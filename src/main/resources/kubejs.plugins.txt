@@ -1,0 +1,1 @@
+dev.obscuria.archogenumjs.kubejs.ArchogenumKubeJSPlugin archogenumjs
